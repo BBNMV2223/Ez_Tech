@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage หน้าหลัก</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: rgb(29, 36, 31);
+            color: rgb(254, 255, 254);
+            line-height: 1.6;
+        }
+        header {
+            background-color: rgb(1, 105, 70);
+            padding: 15px;
+            box-shadow: 0 2px 4px gray;
+            text-align: center;
+        }
+        header h1 {
+            color: rgb(0, 0, 0);
+            font-size: 1.5em;
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            padding: 10px 20px;
+            display: block;
+            transition: color 0.3s;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            color: gray;
+        }
+        main {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 30px auto;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgb(255, 255, 255);
+            background-color: rgb(1, 58, 31);
+            color: white;
+        }
+        h2 {
+            color: white;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid gray;
+            padding-bottom: 10px;
+        }
+        button {
+            background-color: cyan;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: rgb(128, 128, 128);
+        }
+        footer {
+            background-color: rgb(128, 128, 128);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ez Tech<h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">หน้าหลัก</a></li>
+                    <li><a href="products.html">สินค้า</a></li>
+                    <li><a href="about.html">เกี่ยวกับ</a></li>
+                    <li><a href="contact.html">ติดต่อ</a></li>
+                </ul>
+            </nav>
+    </header>
+
+    <main>
+        <h2>สินค้าทั้งหมด</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="com1.png" alt="PC Gaming" width="30%">
+                <h3>PC Gaming</h3>
+                <p>คอมแรงสําหรับเกมเมอร์</p>
+                <p class="price">85,000 บาท</p>
+                <a href="detail-pc.html"><button>ดูรายละเอียด</button></a>
+            </div>
+            <hr>
+            <div class="product-card">
+                <img src="com2.png" alt="PC Gaming" width="30%">
+                <h3>Laptop Work</h3>
+                <p>นํ้าหนักเบา พกพาง่าย ทํางานได้ทุกที่</p>
+                <p class="price">24,000 บาท</p>
+                <button onclick="alert('กรุณาไปหน้ารายละเอียดเพื่อดูข้อมูลเพิ่มเติม');">ดูรายละเอียด</button>
+            </div>
+            <hr>
+            <div class="product-card">
+                <img src="com3.jpg" alt="PC Gaming" width="30%">
+                <h3>Monitor</h3>
+                <p>มีความคมชัดสูง รายละเอียดชัดเจน</p>
+                <p class="price">15,000 บาท</p>
+                <button onclick="alert('กรุณาไปหน้ารายละเอียดเพื่อดูข้อมูลเพิ่มเติม');">ดูรายละเอียด</button>
+            </div>
+            <hr>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 EzTech. All right reserved. Design by suparit boondach</p>
+    </footer>
+
+    <script>
+        console.log(`ตอนนี้มีสินค้าที่แสดงอยู่ทั้งหมด ${document.querySelectorAll('.product-card').length}รายการ`)
+    </script>
+</body>
+</html>
